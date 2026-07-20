@@ -1,0 +1,27 @@
+<p>ng-model works!</p>
+
+<!-- <div>
+    <label for="user-input"> Edit username</label>
+    <input type="text" id="user-input" [(ngModel)]="username"/>
+
+    <p>curr value in memory: {{username}}</p>
+</div> -->
+
+<div>
+    <label for="user-input"> Edit username</label>
+    <input type="text" id="user-input" [(ngModel)]="username"/>
+    @if(isLoggedIn){
+    <p>curr value in memory: {{username}}</p>
+    }
+</div>
+
+<div [ngClass]="{ 'success-alert': isSaved, 'dark-theme': isDarkMode }">
+  Data processed successfully.
+</div>
+<div [ngStyle]="{ 
+  'width': progressPercentage + '%', 
+  'background-color': userCustomColor 
+}">
+</div>
+
+
